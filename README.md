@@ -109,5 +109,4 @@ studyhub/
 - Images: original SVG illustrations created for this project
 - **AI assistance:** Claude (Anthropic) was used to help draft website code, test scripts and documentation. The group reviewed the work and is responsible for explaining it.
  
-External resources are linked, not copied.
- 
+Hii sir if ever i check ni nimo ^^
