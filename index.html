@@ -1,109 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>StudyHub | Learning Resource Guide for First-Year IT and CS Students</title>
-    <meta name="description" content="Unofficial student guide to beginner learning resources for HTML, CSS and programming.">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyHub: A Freshman Academic Resource Hub</title>
+  <meta name="description" content="Unofficial student guide to beginner learning resources for HTML, CSS and programming.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <a class="skip-link" href="#main">Skip to main content</a>
+  <!-- Lets keyboard users jump past the menu -->
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <header class="site-header">
-        <div class="header-inner">
-            <a class="brand" href="index.html">StudyHub</a>
+  <!-- Header and navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">StudyHub</a>
 
-            <nav aria-label="Main navigation">
-                <ul class="nav-list">
-                    <li><a href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="pages/resources.html">Resources</a></li>
-                    <li><a href="pages/help.html">Help and Contact</a></li>
-                </ul>
-            </nav>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="pages/resources.html">Resources</a></li>
+          <li><a href="pages/help.html">Help and Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Top banner: headline, buttons and picture -->
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-text">
+          <h1>Find reliable study materials in one place.</h1>
+          <p class="lead">StudyHub is a learning resource guide for first-year IT and CS students. No more digging through group chats and old posts for that one link.</p>
+
+          <div class="btn-row">
+            <a class="btn" href="pages/resources.html">Browse resources</a>
+            <a class="btn secondary" href="pages/help.html">Study tips and FAQ</a>
+          </div>
         </div>
-    </header>
 
-    <main id="main">
-
-        <section class="hero">
-            <div class="container hero-inner">
-
-                <div class="hero-text">
-                    <h1>Find reliable study materials in one place.</h1>
-                    <p class="lead">StudyHub is a learning resource guide for first-year IT and CS students. No more digging through group chats and old posts for that one link.</p>
-
-                    <div class="btn-row">
-                        <a class="btn" href="pages/resources.html">Browse resources</a>
-                        <a class="btn secondary" href="pages/help.html">Study tips and FAQ</a>
-                    </div>
-                </div>
-
-                <div class="hero-img">
-                    <img src="assets/images/hero-books.svg" alt="Illustration of a laptop showing an HTML tag, with books beside it" width="480" height="300">
-                </div>
-
-            </div>
-        </section>
-
-        <div class="container">
-
-            <section aria-labelledby="purpose">
-                <h2 id="purpose">Why StudyHub exists</h2>
-                <p>New students often struggle to find trustworthy learning materials because links are scattered across chats and posts. StudyHub gathers beginner-friendly resources by subject, each with a short description, so you can pick one and start.</p>
-            </section>
-
-            <section aria-labelledby="quick">
-                <h2 id="quick">Quick links by subject</h2>
-
-                <ul class="cards">
-                    <li class="card">
-                        <img src="assets/images/icon-html.svg" alt="" width="72" height="72">
-                        <h3>HTML</h3>
-                        <p>Structure web pages with the right elements.</p>
-                        <a href="pages/resources.html#html">Go to HTML resources</a>
-                    </li>
-
-                    <li class="card">
-                        <img src="assets/images/icon-css.svg" alt="" width="72" height="72">
-                        <h3>CSS</h3>
-                        <p>Style, lay out and make pages responsive.</p>
-                        <a href="pages/resources.html#css">Go to CSS resources</a>
-                    </li>
-
-                    <li class="card">
-                        <img src="assets/images/icon-code.svg" alt="" width="72" height="72">
-                        <h3>Programming</h3>
-                        <p>Learn core programming ideas from the start.</p>
-                        <a href="pages/resources.html#programming">Go to programming resources</a>
-                    </li>
-                </ul>
-            </section>
-
-            <section aria-labelledby="how">
-                <h2 id="how">How to use this site</h2>
-
-                <ol>
-                    <li>Open <a href="pages/resources.html">Resources</a> and choose a subject.</li>
-                    <li>Read the short description to see if it fits your level.</li>
-                    <li>Open the link. Need study habits or have a suggestion? See <a href="pages/help.html">Help and Contact</a>.</li>
-                </ol>
-            </section>
-
-            <p class="notice">
-                <strong>Note:</strong> StudyHub is an unofficial student project. Always follow your instructors' course materials first.
-            </p>
-
+        <div class="hero-img">
+          <img src="assets/images/hero-books.svg" alt="Illustration of a laptop showing an HTML tag, with books beside it" width="480" height="300">
         </div>
-    </main>
 
-    <footer class="site-footer">
-        <div class="container">
-            <p><strong>Unofficial student project.</strong> StudyHub is a classroom project for ITE 10 (Caraga State University). It is not an official university website and is not endorsed by the university or the linked sites.</p>
-            <p>Images are original SVG drawings by the group. Resource links lead to external sites that the group does not control.</p>
-        </div>
-    </footer>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- Purpose -->
+      <section>
+        <h2>Why StudyHub exists</h2>
+        <p>New students often struggle to find trustworthy learning materials because links are scattered across chats and posts. StudyHub gathers beginner-friendly resources by subject, each with a short description, so you can pick one and start.</p>
+      </section>
+
+      <!-- Quick links to each subject -->
+      <section>
+        <h2>Quick links by subject</h2>
+
+        <ul class="cards">
+          <li class="card">
+            <img src="assets/images/icon-html.svg" alt="" width="72" height="72">
+            <h3>HTML</h3>
+            <p>Structure web pages with the right elements.</p>
+            <a href="pages/resources.html#html">Go to HTML resources</a>
+          </li>
+
+          <li class="card">
+            <img src="assets/images/icon-css.svg" alt="" width="72" height="72">
+            <h3>CSS</h3>
+            <p>Style, lay out and make pages responsive.</p>
+            <a href="pages/resources.html#css">Go to CSS resources</a>
+          </li>
+
+          <li class="card">
+            <img src="assets/images/icon-code.svg" alt="" width="72" height="72">
+            <h3>Programming</h3>
+            <p>Learn core programming ideas from the start.</p>
+            <a href="pages/resources.html#programming">Go to programming resources</a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Steps -->
+      <section>
+        <h2>How to use this site</h2>
+
+        <ol>
+          <li>Open <a href="pages/resources.html">Resources</a> and choose a subject.</li>
+          <li>Read the short description to see if it fits your level.</li>
+          <li>Open the link. Need study habits or have a suggestion? See <a href="pages/help.html">Help and Contact</a>.</li>
+        </ol>
+      </section>
+
+      <!-- Notice -->
+      <p class="notice">
+        <strong>Note:</strong> StudyHub is an unofficial student project. Always follow your instructors' course materials first.
+      </p>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Unofficial student project.</strong> StudyHub is a classroom project for ITE 10 (Caraga State University). It is not an official university website and is not endorsed by the university or the linked sites.</p>
+      <p>Images are original SVG drawings by the group. Resource links lead to external sites that the group does not control.</p>
+    </div>
+  </footer>
 
 </body>
 </html>
