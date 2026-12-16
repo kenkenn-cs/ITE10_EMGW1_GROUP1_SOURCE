@@ -6,8 +6,8 @@ A Web-Based Academic Resource Hub for First-Year IT and Computer Science Student
 **Project:** Final Group Project: Integrated Web Solution Analysis and Development
 **School:** Caraga State University, College of Computing and Information Sciences
 **Term:** AY 2026–2027, First Semester
-**Section / Group No.:** EMGW1 / [Group No.]
-**Instructor:** [Instructor's name]
+**Section / Group No.:** EMGW1 / Group 1
+**Instructor:** John Binze Escol
  
 > **Unofficial student project.** StudyHub is a realistic but hypothetical scenario made for a class. It is not an official university website. The suggestion form is a **demo** and cannot send or store data.
  
@@ -21,6 +21,7 @@ A Web-Based Academic Resource Hub for First-Year IT and Computer Science Student
 | Rodgie A. Pajanustan | Responsive Design and Accessibility Developer |
 | Prime Demetri O. Racaza | Testing and Documentation Lead |
  
+<!--ROBERT-->
 ## Website Purpose
  
 First-year IT and Computer Science students must adjust quickly to new subjects and independent study. Learning materials are often scattered across group chats, social media posts and personal bookmarks. StudyHub gives these students one organized place to find reliable beginner learning resources, grouped by subject (HTML, CSS and programming), each with a short description and a link.
@@ -28,6 +29,7 @@ First-year IT and Computer Science students must adjust quickly to new subjects 
 **Project category:** Education
 **Intended users:** First-year IT and Computer Science students
  
+<!--KENNETH-->
 ## Pages
  
 | Page | File | Main content |
@@ -38,6 +40,7 @@ First-year IT and Computer Science students must adjust quickly to new subjects 
  
 All three pages link to one another through the navigation bar.
  
+<!--ROBERT-->
 ## Website Requirements
  
 | ID | Requirement |
@@ -50,6 +53,7 @@ All three pages link to one another through the navigation bar.
 | R06 | Links and controls work by keyboard. |
 | R07 | The suggestion form checks required fields (demonstration only). |
  
+<!--PRIME-->
 ## How to Open the Website
  
 1. Download or clone this repository.
@@ -60,9 +64,10 @@ Or visit the live website (see below).
  
 ## Links
  
-- **Live website:** [add GitHub Pages URL]
-- **GitHub repository:** [add repository URL]
+- **Live website:** https://kenkenn-cs.github.io/
+- **GitHub repository:** https://github.com/kenkenn-cs/ITE10_EMGW1_GROUP1_SOURCE
  
+<!--ADRIAN-->
 ## Technologies Used
  
 - HTML5 (semantic elements, lists, form controls)
@@ -88,6 +93,7 @@ studyhub/
 └── README.md
 ```
  
+<!--PRIME-->
 ## Scope and Limitations
  
 - The project covers beginner resources, three pages and responsive HTML and CSS design.
@@ -96,6 +102,7 @@ studyhub/
 - The resource links lead to external websites that the group does not control. Their content may change or move.
 - The scenario is not based on a formal survey.
  
+<!--PRIME-->
 ## Acknowledgments and References
  
 - MDN Web Docs, Mozilla Developer Network: https://developer.mozilla.org/
@@ -109,4 +116,4 @@ studyhub/
 - Images: original SVG illustrations created for this project
 - **AI assistance:** Claude (Anthropic) was used to help draft website code, test scripts and documentation. The group reviewed the work and is responsible for explaining it.
  
-Hii sir if ever i check ni nimo ^^
+ 
